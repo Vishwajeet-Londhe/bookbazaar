@@ -67,7 +67,7 @@ Follow these steps to get the project running on your local machine:
 
 1. **Clone the Repository**  
    ```bash
-   git clone https://github.com/sahilmate/bookbazaar.git
+   git clone https://github.com/vishwajeet-londhe/bookbazaar.git
    cd bookbazaar-main
    ```
 
